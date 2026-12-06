@@ -34,17 +34,17 @@ export default function Footer() {
               <div className="flex items-start gap-4">
                 <MapPin className="text-primary mt-1 shrink-0" size={22} />
                 <div>
-                  <span className="block font-bold text-slate-900 text-sm uppercase tracking-wider mb-1">Centre 1 (Primary)</span>
-                  <span className="text-slate-700 text-sm">
-                    Khajaguda, Hyderabad, Telangana
-                  </span>
+                  <span className="block font-bold text-slate-900 text-sm uppercase tracking-wider mb-1">Uppal Bhagayat (Primary)</span>
+                  <UppalAddress />
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <MapPin className="text-primary mt-1 shrink-0" size={22} />
                 <div>
-                  <span className="block font-bold text-slate-900 text-sm uppercase tracking-wider mb-1">Centre 2 · Uppal Bhagayat</span>
-                  <UppalAddress />
+                  <span className="block font-bold text-slate-900 text-sm uppercase tracking-wider mb-1">Khajaguda (Secondary)</span>
+                  <span className="text-slate-700 text-sm">
+                    Aswini Allergy Centre, Khajaguda, Hyderabad, Telangana 500075
+                  </span>
                 </div>
               </div>
               <div className="flex items-center gap-4 pt-2">
