@@ -28,7 +28,16 @@ export default function LocationSection() {
                   <MapPin size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg">Khajaguda (Primary)</h3>
+                  <h3 className="font-bold text-lg">Uppal Bhagayat (Primary)</h3>
+                  <UppalAddress />
+                </div>
+              </div>
+              <div className="flex gap-4 p-6 rounded-2xl bg-white border border-slate-100 shadow-sm">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
+                  <MapPin size={24} />
+                </div>
+                <div>
+                  <h3 className="font-bold text-lg">Khajaguda (Secondary)</h3>
                   <p className="text-slate-500 text-sm">Aswini Allergy Centre, Khajaguda, <br/> Hyderabad, Telangana 500075</p>
                   <p className="mt-2 text-slate-600 text-sm">Serving patients from Gachibowli, Madhapur, and beyond.</p>
                 </div>
@@ -52,15 +61,6 @@ export default function LocationSection() {
                     <h3 className="font-bold text-sm">Helpline</h3>
                     <p className="text-slate-500 text-xs">+91 80743 68748</p>
                   </div>
-                </div>
-              </div>
-              <div className="flex gap-4 p-6 rounded-2xl bg-white border border-slate-100 shadow-sm">
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
-                  <MapPin size={24} />
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg">Uppal Bhagayat</h3>
-                  <UppalAddress />
                 </div>
               </div>
             </div>
