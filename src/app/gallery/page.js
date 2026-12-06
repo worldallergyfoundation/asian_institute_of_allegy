@@ -4,21 +4,18 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { Plus } from "lucide-react";
 
 const images = [
   { src: "/images/Asian.webp", title: "Asian Institute Entrance" },
   {
     src: "/images/uppal-bhagayat-front-entrance.webp",
-    title: "Asian Institute of Allergy and Aswini Allergy Centre sign above the entrance gates",
-    caption: "Uppal Bhagayat · Front entrance",
+    title: "Front entrance of the Asian Institute of Allergy in Uppal Bhagayat, with the Aswini Allergy Centre sign above the gates",
     width: 1152,
     height: 1536,
   },
   {
     src: "/images/uppal-bhagayat-exterior.webp",
-    title: "Corner view of the institute building with arched windows and the entrance on the left",
-    caption: "Uppal Bhagayat · Building exterior",
+    title: "Exterior of the Uppal Bhagayat centre seen from the corner, with arched windows and the entrance on the left",
     width: 1285,
     height: 1536,
   },
@@ -74,29 +71,15 @@ export default function GalleryPage() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.05 }}
-              className="relative group cursor-pointer break-inside-avoid rounded-3xl overflow-hidden shadow-xl"
+              className="break-inside-avoid rounded-3xl overflow-hidden shadow-xl"
             >
               <Image
                 src={img.src}
                 alt={img.title}
                 width={img.width ?? 800}
                 height={img.height ?? 600}
-                className="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-700"
+                className="w-full h-auto object-cover"
               />
-              {img.caption ? (
-                <figcaption className="relative bg-white px-5 py-3 text-sm font-semibold text-slate-800">
-                  {img.caption}
-                </figcaption>
-              ) : (
-                <div className="absolute inset-0 bg-black/40 backdrop-blur-[2px] opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center">
-                  <div className="w-16 h-16 rounded-full bg-white/10 border border-white/20 backdrop-blur-xl flex items-center justify-center transform scale-50 group-hover:scale-100 transition-transform duration-500">
-                    <Plus className="text-white" size={32} />
-                  </div>
-                  <div className="absolute bottom-6 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity delay-100">
-                    <p className="text-[10px] font-black text-white/60 uppercase tracking-[0.4em] whitespace-nowrap">Asian Institute • Global Excellence</p>
-                  </div>
-                </div>
-              )}
             </motion.figure>
           ))}
         </div>
