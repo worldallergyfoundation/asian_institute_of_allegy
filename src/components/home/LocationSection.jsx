@@ -1,8 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MapPin, Navigation, Phone, Clock } from "lucide-react";
+import { MapPin, Phone, Clock } from "lucide-react";
 import Image from "next/image";
+import UppalAddress from "@/components/UppalAddress";
 
 export default function LocationSection() {
   return (
@@ -18,10 +19,7 @@ export default function LocationSection() {
           >
             <div>
               <span className="text-primary font-bold tracking-[0.3em] uppercase text-xs mb-4 block">Centre of Excellence</span>
-              <h2 className="text-4xl md:text-6xl font-bold font-heading tracking-tight mb-6">Visit our <br/> <span className="text-primary italic">Clinical Hub</span></h2>
-              <p className="text-slate-600 text-lg leading-relaxed max-w-md font-medium">
-                Our specialized allergy facility is located in Khajaguda, Hyderabad, serving patients from Gachibowli, Madhapur, and beyond.
-              </p>
+              <h2 className="text-4xl md:text-6xl font-bold font-heading tracking-tight mb-6">Visit our <br/> <span className="text-primary italic">Hyderabad centres</span></h2>
             </div>
 
             <div className="space-y-6">
@@ -30,8 +28,9 @@ export default function LocationSection() {
                   <MapPin size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg">Our Address</h3>
+                  <h3 className="font-bold text-lg">Khajaguda (Primary)</h3>
                   <p className="text-slate-500 text-sm">Aswini Allergy Centre, Khajaguda, <br/> Hyderabad, Telangana 500075</p>
+                  <p className="mt-2 text-slate-600 text-sm">Serving patients from Gachibowli, Madhapur, and beyond.</p>
                 </div>
               </div>
 
@@ -41,7 +40,7 @@ export default function LocationSection() {
                     <Clock size={20} />
                   </div>
                   <div>
-                    <h3 className="font-bold text-sm">Timings</h3>
+                    <h3 className="font-bold text-sm">Khajaguda timings</h3>
                     <p className="text-slate-500 text-xs">Mon - Sat: 9 AM - 8 PM</p>
                   </div>
                 </div>
@@ -53,6 +52,15 @@ export default function LocationSection() {
                     <h3 className="font-bold text-sm">Helpline</h3>
                     <p className="text-slate-500 text-xs">+91 80743 68748</p>
                   </div>
+                </div>
+              </div>
+              <div className="flex gap-4 p-6 rounded-2xl bg-white border border-slate-100 shadow-sm">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
+                  <MapPin size={24} />
+                </div>
+                <div>
+                  <h3 className="font-bold text-lg">Uppal Bhagayat</h3>
+                  <UppalAddress />
                 </div>
               </div>
             </div>
