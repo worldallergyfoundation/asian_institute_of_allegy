@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import UppalAddress from "@/components/UppalAddress";
 import { MapPin, Phone, Mail } from "lucide-react";
 
 export default function Footer() {
@@ -42,10 +43,8 @@ export default function Footer() {
               <div className="flex items-start gap-4">
                 <MapPin className="text-primary mt-1 shrink-0" size={22} />
                 <div>
-                  <span className="block font-bold text-slate-900 text-sm uppercase tracking-wider mb-1">Centre 2</span>
-                  <span className="text-slate-700 text-sm">
-                    Uppal Bhagayat, Hyderabad, Telangana
-                  </span>
+                  <span className="block font-bold text-slate-900 text-sm uppercase tracking-wider mb-1">Centre 2 · Uppal Bhagayat</span>
+                  <UppalAddress />
                 </div>
               </div>
               <div className="flex items-center gap-4 pt-2">
