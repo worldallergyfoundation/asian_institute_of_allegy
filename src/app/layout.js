@@ -142,25 +142,35 @@ export default function RootLayout({ children }) {
                 "medicalSpecialty": ["Allergy", "Immunology", "Pulmonology"],
                 "address": {
                   "@type": "PostalAddress",
-                  "streetAddress": "Khajaguda",
+                  "streetAddress": "Plot No. 1294, Street No. 79, HMDA Layout Road, lane adjacent to Kalabhairava Temple, Raghavendra Nagar Colony, Gayatri Nagar, Uppal Bhagayat",
                   "addressLocality": "Hyderabad",
                   "addressRegion": "Telangana",
-                  "postalCode": "500075",
+                  "postalCode": "500039",
                   "addressCountry": "India"
                 },
                 "geo": {
                   "@type": "GeoCoordinates",
-                  "latitude": "17.4123", 
-                  "longitude": "78.3610"
+                  "latitude": 17.393958,
+                  "longitude": 78.573811
                 },
-                "openingHoursSpecification": [
-                  {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-                    "opens": "10:00",
-                    "closes": "19:00"
+                "hasMap": "https://goo.gl/maps/jnFcGqXr8fbcUqXh8?g_st=aw",
+                "department": {
+                  "@type": "MedicalClinic",
+                  "name": "Aswini Allergy Centre, Khajaguda",
+                  "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Khajaguda",
+                    "addressLocality": "Hyderabad",
+                    "addressRegion": "Telangana",
+                    "postalCode": "500075",
+                    "addressCountry": "India"
+                  },
+                  "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": "17.4123",
+                    "longitude": "78.3610"
                   }
-                ],
+                },
                 "sameAs": [
                   "https://www.facebook.com/AsianInstituteOfAllergy",
                   "https://www.instagram.com/asianinstituteofallergy",
