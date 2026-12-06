@@ -4,10 +4,24 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { Maximize2, Plus } from "lucide-react";
+import { Plus } from "lucide-react";
 
 const images = [
   { src: "/images/Asian.webp", title: "Asian Institute Entrance" },
+  {
+    src: "/images/uppal-bhagayat-front-entrance.webp",
+    title: "Asian Institute of Allergy and Aswini Allergy Centre sign above the entrance gates",
+    caption: "Uppal Bhagayat · Front entrance",
+    width: 1152,
+    height: 1536,
+  },
+  {
+    src: "/images/uppal-bhagayat-exterior.webp",
+    title: "Corner view of the institute building with arched windows and the entrance on the left",
+    caption: "Uppal Bhagayat · Building exterior",
+    width: 1285,
+    height: 1536,
+  },
   { src: "/images/Aswini-Allergy-Centre-Hyderabad-Achieves-National-Recognition-for-RootCause-Allergy-Management-1275x768.webp", title: "National Recognition" },
   { src: "/images/Before-and-after-treatment-of-chronic-skin-allergy-with-swelling-and-ulcers-resolved-after-immunotherapy-at-Aswini-Allergy-Centre-Hyderabad-1275x7.webp", title: "Clinical Recovery Story" },
   { src: "/images/Work shop on allegy.webp", title: "Allergy Workshop" },
@@ -54,7 +68,7 @@ export default function GalleryPage() {
 
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-8 space-y-8">
           {images.map((img, i) => (
-            <motion.div
+            <motion.figure
               key={img.src}
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -65,20 +79,25 @@ export default function GalleryPage() {
               <Image
                 src={img.src}
                 alt={img.title}
-                width={800}
-                height={600}
+                width={img.width ?? 800}
+                height={img.height ?? 600}
                 className="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-black/40 backdrop-blur-[2px] opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center">
-                <div className="w-16 h-16 rounded-full bg-white/10 border border-white/20 backdrop-blur-xl flex items-center justify-center transform scale-50 group-hover:scale-100 transition-transform duration-500">
-                  <Plus className="text-white" size={32} />
+              {img.caption ? (
+                <figcaption className="relative bg-white px-5 py-3 text-sm font-semibold text-slate-800">
+                  {img.caption}
+                </figcaption>
+              ) : (
+                <div className="absolute inset-0 bg-black/40 backdrop-blur-[2px] opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center">
+                  <div className="w-16 h-16 rounded-full bg-white/10 border border-white/20 backdrop-blur-xl flex items-center justify-center transform scale-50 group-hover:scale-100 transition-transform duration-500">
+                    <Plus className="text-white" size={32} />
+                  </div>
+                  <div className="absolute bottom-6 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity delay-100">
+                    <p className="text-[10px] font-black text-white/60 uppercase tracking-[0.4em] whitespace-nowrap">Asian Institute • Global Excellence</p>
+                  </div>
                 </div>
-                
-                <div className="absolute bottom-6 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity delay-100">
-                   <p className="text-[10px] font-black text-white/60 uppercase tracking-[0.4em] whitespace-nowrap">Asian Institute • Global Excellence</p>
-                </div>
-              </div>
-            </motion.div>
+              )}
+            </motion.figure>
           ))}
         </div>
       </section>
